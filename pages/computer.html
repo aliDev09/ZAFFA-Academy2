@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Компютер</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header__nav-blocks container">
+            <img src="../img/zaffa academy 2 1.png" alt="Logo">
+
+            <div class="header__nav-blocks-blocks">
+                <div class="header__nav-blocks-block">
+                    <i class="fa-solid fa-phone"></i>
+                    <div class="header__nav-blocks-blocks-block1">
+                        <p class="mb-0 header__nav-blocks-blocks-text1">Вызов:</p>
+                        <a href="tel: +998 99 809 38 78" class="header__nav-blocks-blocks-link text-decoration-none">+998 99 809 38 78</a>
+                    </div>
+                </div>
+                <div class="header__nav-blocks-block">
+                    <i class="fa-regular fa-clock"></i>
+                    <div class="header__nav-blocks-blocks-block1">
+                        <p class="mb-0 header__nav-blocks-blocks-text1">График работы:</p>
+                        <p class="mb-0 header__nav-blocks-blocks-text2">с 8:00 до 21:00</p>
+                    </div>
+                </div>
+                <div class="header__nav-blocks-block">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div class="header__nav-blocks-blocks-block1">
+                        <p class="mb-0 header__nav-blocks-blocks-text1">Адрес:</p>
+                        <p class="mb-0 header__nav-blocks-blocks-text3">Ташкентская область, город Янгиёл, рядом с новым
+                            мостом, напротив «TEXNO CITY».</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <nav class="header__nav container">
+
+            <p class="title__media mb-0 ms-4">Меню</p>
+
+            <div class="header__nav-links">
+                <div class="header__nav-links-link">
+                    <ul class="header__list">
+                        <li><a href="../index.html" class="header__link">Главная</a></li>
+                        <li><a href="../about.html" class="header__link">О нас</a></li>
+                        <li><a href="../course.html" class="header__link">Курсы</a></li>
+                        <li><a href="#" class="header__link">Контакты</a></li>
+                        <li><a href="#" class="header__link">Тесты</a></li>
+                    </ul>
+                </div>
+
+                <div class="header__nav-links-block">
+                    <div class="d-flex">
+                        <p class="mb-0 mt-0">РУС</p>
+                        <i class="fa-solid fa-globe mt-1 ms-2"></i>
+                    </div>
+
+                    <button class="header__nav-links-btn">Войти</button>
+                </div>
+
+            </div>
+
+            <div class="lines me-4">
+                <div class="line__media"></div>
+                <div class="line__media"></div>
+                <div class="line__media"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="computer__content">
+            <div>
+                <p class="computer__content-title">
+                    Курс «Компютер»
+                </p>
+            </div>
+        </section>
+
+        <section class="courseFront__about container">
+            <div class="courseFront__block">
+                <img src="../img/calendar.png" alt="">
+
+                <p class="courseFront__block-title">6 месяцев</p>
+
+                <p class="courseFront__block-text">Длительность курса</p>
+            </div>
+
+            <div class="courseFront__block">
+                <img src="../img/book.png" alt="">
+
+                <p class="courseFront__block-title">48 уроков</p>
+
+                <p class="courseFront__block-text">Количество уроков:</p>
+            </div>
+            
+            <div class="courseFront__block">
+                <img src="../img/ITshnik.png" alt="">
+
+                <p class="courseFront__block-title">Очно / онлайн</p>
+
+                <p class="courseFront__block-text">Форматы обучения</p>
+            </div>
+
+            <div class="courseFront__block">
+                <img src="../img/clock.png" alt="">
+
+                <p class="courseFront__block-title">90 минут</p>
+
+                <p class="courseFront__block-text">Длительность урока:</p>
+            </div>
+        </section>
+
+        <section class="whatYouStudy__content container">
+            <div class="whatYouStudy__content-block">
+                <p class="whatYouStudy__content-block-title">
+                    Что вы узнаете в этом курсе
+                </p>
+
+                <p class="whatYouStudy__content-block-text">
+                    Курс, где вы получите мощный старт в графическом и веб-дизайне. Мы поможем освоить с нуля весь набор инструментов, необходимых для полноценной работы современного дизайнера.
+                </p>
+
+                <p class="whatYouStudy__content-block-text">
+                    Всего за  уроков (4 месяцев)вы освоите все необходимые навыки для полноценной профессии.
+                </p>
+            </div>
+
+            <img src="../img/computer_img.png" alt="">
+        </section>
+
+        <section style="margin-top: 200px; margin-bottom: 200px;" class="container">
+            <div class="tab-wrapper">
+                <div class="tab-list">
+                    <button class="tab-item" onclick="showTab(event, 'panel1')">1-месяц</button>
+                    <button class="tab-item" onclick="showTab(event, 'panel2')">2-3 месяц</button>
+                    <button class="tab-item" onclick="showTab(event, 'panel3')">4-5 месяц</button>
+                    <button class="tab-item" onclick="showTab(event, 'panel4')">6 месяц</button>
+                </div>
+                <div class="tab-pane" id="panel1">
+                    <div class="accordion-wrapper">
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">1. HTML</button>
+                            <div class="accordion-content">
+                                <p>1. HTML</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">2. CSS</button>
+                            <div class="accordion-content">
+                                <p>2. CSS</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">3. Figma</button>
+                            <div class="accordion-content">
+                                <p>3. Figma</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane" id="panel2">
+                    <div class="accordion-wrapper">
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">1. HTML</button>
+                            <div class="accordion-content">
+                                <p>1. HTML</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">2. CSS</button>
+                            <div class="accordion-content">
+                                <p>2. CSS</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">3. Figma</button>
+                            <div class="accordion-content">
+                                <p>3. Figma</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane" id="panel3">
+                    <div class="accordion-wrapper">
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">1. HTML</button>
+                            <div class="accordion-content">
+                                <p>1. HTML</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">2. CSS</button>
+                            <div class="accordion-content">
+                                <p>2. CSS</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">3. Figma</button>
+                            <div class="accordion-content">
+                                <p>3. Figma</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane" id="panel4">
+                    <div class="accordion-wrapper">
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">1. HTML</button>
+                            <div class="accordion-content">
+                                <p>1. HTML</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">2. CSS</button>
+                            <div class="accordion-content">
+                                <p>2. CSS</p>
+                            </div>
+                        </div>
+                        <div class="accordion-entry">
+                            <button class="accordion-toggle" onclick="toggleAccordion(event)">3. Figma</button>
+                            <div class="accordion-content">
+                                <p>3. Figma</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="container about__study__content">
+            <div class="about__study">
+                <p class="about__study-title">ОБ ОБУЧЕНИИ</p>
+
+                <ul class="main__list">
+                    <li>Обучение проводится в группе или в индивидуальный.</li>
+                    <li>Одна группа состоит из 15 человек.</li>
+                    <li>Один месяц - 8 занятий.</li>
+                    <li>Один урок - 90 минут.</li>
+                    <li>Курс - 48 уроков.</li>
+                    <li>2 урока в неделю.</li>
+                </ul>
+            </div>
+
+            <div class="about__study">
+                <p class="about__study-title">Запись на курс</p>
+
+                <form class="form__main"> 
+                    <label>Ф.И.О</label>
+                    <input type="text">
+
+                    <label>Номер телефона</label>
+                    <input type="number">
+
+                    <label>Предмет</label>
+                    <select>
+                        <option value="">Компютер</option>
+                        <option value="">IT</option>
+                        <option value="">Бухгалтерия</option>
+                        <option value="">Русский Язык</option>
+                        <option value="">Английский Язык</option>
+                    </select>
+
+                    <label>Тип учебы</label>
+                    <select>
+                        <option value="">Группа</option>
+                        <option value="">Индивидуальный</option>
+                    </select>
+
+                    <button class="form__main-btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 200px;">
+        <nav class="footer__nav container">
+            <div class="footer__nav-block">
+                <img src="../img/zaffa_logo.png" alt="">
+
+                <div>
+                    <a href="https://www.instagram.com/zaffa.academy/" target="_blank"> <i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@ZAFFA_ACADEMY" target="_blank"> <i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://t.me/ZAFFA_ACADEMY" target="_blank"> <i class="fa-brands fa-telegram"></i></a>
+                </div>
+
+                <a href="https://zaffaacademy.uz/"
+                    class="footer__nav-block-link text-decoration-none" target="_blank">@zaffaacademy.uz</a>
+            </div>
+
+            <div class="footer__links">
+                <div>
+                    <p class="footer__links-text">Sitemap</p>
+                    <ul class="footer__list">
+                        <li><a href="../index.html" class="footer__link text-decoration-none">Home</a></li>
+                        <li><a href="../about.html" class="footer__link text-decoration-none">Abouts</a></li>
+                        <li><a href="#" class="footer__link text-decoration-none">Growers</a></li>
+                        <li><a href="#" class="footer__link text-decoration-none">Merchants</a></li>
+                        <li><a href="#" class="footer__link text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="footer__links-text">Курсы</p>
+                    <ul class="footer__list">
+                        <li><a href="web_design.html" class="footer__link text-decoration-none">Веб дизайн</a></li>
+                        <li><a href="frontend.html" class="footer__link text-decoration-none">Фронтенд</a></li>
+                        <li><a href="backend.html" class="footer__link text-decoration-none">Бэкэнд</a></li>
+                        <li><a href="#" class="footer__link text-decoration-none">Компютер</a></li>
+                        <li><a href="#" class="footer__link text-decoration-none">Англ язык</a></li>
+                        <li><a href="rus.html" class="footer__link text-decoration-none">Русский язык</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__office">
+                <p class="footer__office-title">Head Office</p>
+
+                <p class="footer__office-text">
+                    Янгиюль, рядом с новым мостом, напротив "TEXNO CITY" здание "ZAFFA EDU"
+                </p>
+
+                <div class="footer__office-tel">
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div class="footer__office-tel-tels">
+                        <a href="tel: +998 (99) 809 38 78" class="text-decoration-none">+998 (99) 809 38 78</a>
+                        <a href="tel: +998 (99) 800 38 78" class="text-decoration-none">+998 (99) 800 38 78</a>
+                    </div>
+                </div>
+
+                <p class="footer__office-copyright">
+                    © 2020 Lift Media All rights reserved.
+                </p>
+            </div>
+        </nav>
+    </footer>
+
+    <script src="../libs/fontawesome.js"></script>
+    <script src="../js/landin.js"></script>
+</body>

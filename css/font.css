@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'Calibri';
+    src: url('../fonts/calibri.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Calibri';
+    src: url('../fonts/calibri_bold.ttf');
+    font-weight: 700;
+}
